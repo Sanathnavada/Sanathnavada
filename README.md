@@ -1,48 +1,19 @@
-#  Sanathnavada
+# Hi, I'm Sanath
 
-**Software development Engineer**
+I'm a software engineer based in Bengaluru, building AI/ML, computer vision and backend systems for real-world use. My experience covers the full development lifecycle, from requirements and system design through implementation, production deployment and delivery.
 
----
+## What I'm currently working on
 
-##  About Me
+**[Adaptive Inference Serving](https://github.com/Sanathnavada/adaptive-inference-serving)** ([case study](https://sanathnavada.github.io/adaptive-inference-serving/))
+A system for serving several models on shared GPUs, built to compare how scheduling policies balance deadline-bound requests against background work. In my tests so far, a fixed limit on background work has performed at least as well as the adaptive approaches.
 
-I'm a passionate developer with a  foundation in **data engineering**, **backend systems**, and **machie learning**. I'm experienced in building scalable applications, processing data pipelines, and architecting modular microservices and buildign ML models . 
+**[Injection Defense Eval](https://github.com/Sanathnavada/injection-defense-eval)**
+An evaluation of prompt injection defenses for tool-using assistants, measuring both the attacks each one stops and the legitimate work it disrupts. Rule checks on actions preserved normal tasks but missed some attacks, while removing suspicious text stopped attacks but, with a small guard model, often removed real facts too.
 
-Currently exploring the intersection of **data science**, **backend engineering**, and **devops**. I'm driven by solving complex problems and continuously expanding my technical skillset.
+## Tools I reach for
 
----
+Python and TypeScript. PyTorch, CUDA, TensorRT, FFmpeg and NVDEC for vision and GPU work. FastAPI, React, LangGraph, RabbitMQ, PostgreSQL, MongoDB and Docker for backend and application development.
 
-## 💻 Tech Stack
+## Say hello
 
-**Languages:**
-- Python •  SQL
-
-**Core Competencies:**
-- Data Engineering & Analytics 
-- Backend Development (Microservices Architecture, REST APIs)
-- Database Design (SQL)
-- docker and K8
-
----
-
-## 📚 Portfolio Projects
-
-### **🎯 Active Projects**
-
-| Project | Description | Tech Stack | Status |
-|---------|-------------|-----------|--------|
-| **[Code](https://github.com/Sanathnavada/Code)** | Modular backend services & data processing pipelines | Python | 🔄 Active |
-| **[RNSPORTAL](https://github.com/Sanathnavada/RNSPORTAL)** | Full-stack web application | JavaScript, Frontend | ✅ Complete |
-
-### **📖 Educational Projects**
-
-| Semester | Repository | Language | Focus |
-|----------|-----------|----------|-------|
-| **Sem 2** | [sem-2](https://github.com/Sanathnavada/sem-2) | C | Programming Fundamentals |
-| **Sem 3** | [Sem-3](https://github.com/Sanathnavada/Sem-3) | C | DSA & Algorithms |
-| **Sem 4** | [Sem-4](https://github.com/Sanathnavada/Sem-4) | Java | OOP & Design Patterns |
-| **Sem 5** | [sem-5-cns-lab](https://github.com/Sanathnavada/sem-5-cns-lab) | Java | Cryptography & Network Security |
-
-
----
-
+[LinkedIn](https://www.linkedin.com/in/sanath-kumar-n-14720520a) · [Resume](https://sanathnavada.github.io/)
